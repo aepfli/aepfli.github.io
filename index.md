@@ -135,8 +135,8 @@ layout: home
           <p>Official organizer of the <a href="https://ocgroups.dev/cncf/group/cloud-native-graz">CNCF community group</a> in Graz, regular in-person meetups with talks for the local cloud-native crowd.</p>
         </div>
         <div class="cred">
-          <h3>CloudLand co-organizer</h3>
-          <p>Helping organize the <a href="https://www.cloudland.org">CloudLand</a> festival, where I've also been on stage since 2025.</p>
+          <h3>CloudLand program committee</h3>
+          <p>On the program committee of the <a href="https://www.cloudland.org">CloudLand</a> festival, where I've also been on stage since 2025.</p>
         </div>
         <div class="cred">
           <h3>OpenFeature challenge on offon.dev</h3>

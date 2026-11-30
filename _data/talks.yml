@@ -329,7 +329,7 @@
   when: "Ongoing"
   event: "CloudLand"
   where: "Heide Park"
-  title: "Co-organizer"
+  title: "Program committee member"
   links:
     - text: "Festival"
       url: "https://www.cloudland.org"
