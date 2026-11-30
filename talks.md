@@ -114,6 +114,16 @@ I take the stage as a CNCF Ambassador, an AAIF Ambassador, and an OpenFeature ma
 {% assign meetups = site.data.talks | where: "section", "meetup" %}
 {% include talk-list.html items=meetups %}
 
+## Organizing & community
+
+{% assign organizing = site.data.talks | where: "section", "organizing" %}
+{% include talk-list.html items=organizing %}
+
+## Interviews & mentions
+
+{% assign mentions = site.data.talks | where: "section", "mention" %}
+{% include talk-list.html items=mentions %}
+
 ---
 
 Want me to speak at your event? [Get in touch](mailto:simon@schrottner.at) with the date, the audience, and roughly what you want them to walk away with. I'll come back honestly about whether I'm the right fit.

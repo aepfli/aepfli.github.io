@@ -132,7 +132,15 @@ layout: home
         </div>
         <div class="cred">
           <h3>Cloud Native Graz organizer</h3>
-          <p>Organizing the <a href="https://ocgroups.dev/cncf/group/cloud-native-graz">CNCF community group</a> in Graz, regular in-person meetups with talks for the local cloud-native crowd.</p>
+          <p>Official organizer of the <a href="https://ocgroups.dev/cncf/group/cloud-native-graz">CNCF community group</a> in Graz, regular in-person meetups with talks for the local cloud-native crowd.</p>
+        </div>
+        <div class="cred">
+          <h3>CloudLand co-organizer</h3>
+          <p>Helping organize the <a href="https://www.cloudland.org">CloudLand</a> festival, where I've also been on stage since 2025.</p>
+        </div>
+        <div class="cred">
+          <h3>OpenFeature challenge on offon.dev</h3>
+          <p>Designed and built <a href="https://offon.dev/adventures/blind-by-design/">Blind by Design</a> in May 2026, three hands-on levels that start with OpenFeature and flagd in Java and Spring Boot and end with OpenTelemetry metrics and rolling back a bad fractional rollout. Still open to play.</p>
         </div>
         <div class="cred">
           <h3>Team captain at Dynatrace</h3>
