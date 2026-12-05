@@ -9,8 +9,9 @@
 #           until it goes live, then takes its date
 # links   : text and url, shown in order
 
-- section: upcoming
-  when: "Dec 2–3, 2026"
+- section: conference
+  year: "2026"
+  when: "Dec 2–3"
   event: "Cloud Native AI Summit"
   where: "Paris"
   title: "Two Agents Walk Into a Bar"
@@ -173,16 +174,7 @@
 
 - section: conference
   year: "2025"
-  event: "KubeCon + CloudNativeCon EU"
-  where: "London"
-  title: "OpenFeature's Positive Impact on Confidence at Dynatrace"
-  note: "with Todd Baert"
-  links:
-    - text: "Recording"
-      url: "https://www.youtube.com/watch?v=pvjmPTTyCfc"
-
-- section: conference
-  year: "2025"
+  when: "Nov 12–14"
   event: "Devoxx Morocco"
   where: "Marrakech"
   title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
@@ -192,6 +184,7 @@
 
 - section: conference
   year: "2025"
+  when: "Oct 12–15"
   event: "JavaCro"
   where: "Rovinj"
   title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
@@ -201,6 +194,17 @@
 
 - section: conference
   year: "2025"
+  when: "Jul 1–4"
+  event: "Cloudland"
+  where: "Heide Park"
+  title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
+  links:
+    - text: "Slides"
+      url: "https://schrottner.at/openFeatureTalk/"
+
+- section: conference
+  year: "2025"
+  when: "May 28–30"
   event: "JCON OpenBlend Slovenia"
   where: "Portorož"
   title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
@@ -210,12 +214,14 @@
 
 - section: conference
   year: "2025"
-  event: "Cloudland"
-  where: "Heide Park"
-  title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
+  when: "Apr 1–4"
+  event: "KubeCon + CloudNativeCon EU"
+  where: "London"
+  title: "OpenFeature's Positive Impact on Confidence at Dynatrace"
+  note: "with Todd Baert"
   links:
-    - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+    - text: "Recording"
+      url: "https://www.youtube.com/watch?v=pvjmPTTyCfc"
 
 - section: meetup
   when: "Nov 2026"
