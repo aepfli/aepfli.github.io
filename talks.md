@@ -13,10 +13,13 @@ I speak regularly on feature flagging, observability, developer experience, and 
   <figcaption>KCD Sofia and Devoxx Belgium, 2026.</figcaption>
 </figure>
 
+{% assign upcoming = site.data.talks | where: "section", "upcoming" %}
+{% if upcoming.size > 0 %}
+
 ## Upcoming
 
-{% assign upcoming = site.data.talks | where: "section", "upcoming" %}
 {% include talk-list.html items=upcoming %}
+{% endif %}
 
 ## Book me for your event
 
