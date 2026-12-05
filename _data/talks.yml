@@ -96,6 +96,19 @@
 
 - section: conference
   year: "2026"
+  when: "July"
+  event: "WeAreDevelopers World Congress"
+  where: "Online"
+  title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
+  note: "virtual stage"
+  links:
+    - text: "Recording"
+      url: "https://www.wearedevelopers.com/events/world-congress-2026-europe-virtual-stage/sessions/1550-fun-with-flags-how"
+    - text: "Slides"
+      url: "https://schrottner.at/openFeatureTalk/"
+
+- section: conference
+  year: "2026"
   when: "May 26–27"
   event: "JNation"
   where: "Coimbra"
