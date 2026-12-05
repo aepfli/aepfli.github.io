@@ -1,10 +1,12 @@
 # Every appearance, in one place, rendered by talks.md and by the upcoming list
 # on the front page. Keeping it here is what stops the two drifting apart.
 #
-# section : upcoming | conference | meetup
+# section : upcoming | conference | meetup | organizing | mention
 # year    : string, groups the past conference lists
-# when    : upcoming and meetup entries carry the year, conference entries do
-#           not, because the year heading above them already says it
+# when    : upcoming, meetup, organizing and mention entries carry the year,
+#           conference entries do not, because the year heading above them
+#           already says it. An unreleased mention says "Coming soon" here
+#           until it goes live, then takes its date
 # links   : text and url, shown in order
 
 - section: upcoming
@@ -89,6 +91,19 @@
       url: "https://www.containerdays.io/containerdays-hamburg-2026/speakers/"
     - text: "Recording"
       url: "https://www.youtube.com/watch?v=Ubt5KuE3xh8"
+    - text: "Slides"
+      url: "https://schrottner.at/openFeatureTalk/"
+
+- section: conference
+  year: "2026"
+  when: "July"
+  event: "WeAreDevelopers World Congress"
+  where: "Online"
+  title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
+  note: "virtual stage"
+  links:
+    - text: "Recording"
+      url: "https://www.wearedevelopers.com/events/world-congress-2026-europe-virtual-stage/sessions/1550-fun-with-flags-how"
     - text: "Slides"
       url: "https://schrottner.at/openFeatureTalk/"
 
@@ -313,3 +328,60 @@
   links:
     - text: "Recording"
       url: "https://www.youtube.com/watch?v=mwCIseNiBJo"
+
+- section: organizing
+  when: "Ongoing"
+  event: "Cloud Native Graz"
+  where: "Graz"
+  title: "Official organizer of the local CNCF meetup"
+  links:
+    - text: "Group"
+      url: "https://ocgroups.dev/cncf/group/cloud-native-graz"
+
+- section: organizing
+  when: "Ongoing"
+  event: "CloudLand"
+  where: "Heide Park"
+  title: "Program committee member"
+  links:
+    - text: "Festival"
+      url: "https://www.cloudland.org"
+
+- section: organizing
+  when: "May 2026"
+  event: "offon.dev"
+  where: "Online"
+  title: "Blind by Design"
+  note: "a three-level OpenFeature challenge I designed and built, still open to play"
+  links:
+    - text: "Play"
+      url: "https://offon.dev/adventures/blind-by-design/"
+
+- section: mention
+  when: "Coming soon"
+  event: "Udienza podcast with Luca Berton"
+  where: "Utrecht"
+  title: "#104 OpenFeature and AI at runtime"
+  note: "recorded at Dutch Cloud Native Day 2026"
+  links:
+    - text: "Episode"
+      url: "https://www.udienza.com/episodes/simon-schrottner"
+
+- section: mention
+  when: "Nov 2026"
+  event: "Luca Berton"
+  where: "Amsterdam"
+  title: "Fun with Flags: OpenFeature at the Amsterdam JUG, Hosted by Flagsmith"
+  note: "blog write-up"
+  links:
+    - text: "Write-up"
+      url: "https://lucaberton.com/blog/amsterdam-jug-flagsmith-openfeature-2026/"
+
+- section: mention
+  when: "May 2026"
+  event: "DevoxxUK"
+  where: "London"
+  title: "Conference interview"
+  links:
+    - text: "Interview"
+      url: "https://www.youtube.com/watch?v=5QXK2SBdcNk"

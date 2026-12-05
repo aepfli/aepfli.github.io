@@ -132,7 +132,15 @@ layout: home
         </div>
         <div class="cred">
           <h3>Cloud Native Graz organizer</h3>
-          <p>Organizing the <a href="https://ocgroups.dev/cncf/group/cloud-native-graz">CNCF community group</a> in Graz, regular in-person meetups with talks for the local cloud-native crowd.</p>
+          <p>Official organizer of the <a href="https://ocgroups.dev/cncf/group/cloud-native-graz">CNCF community group</a> in Graz, regular in-person meetups with talks for the local cloud-native crowd.</p>
+        </div>
+        <div class="cred">
+          <h3>CloudLand program committee</h3>
+          <p>On the program committee of the <a href="https://www.cloudland.org">CloudLand</a> festival, where I've also been on stage since 2025.</p>
+        </div>
+        <div class="cred">
+          <h3>OpenFeature challenge on offon.dev</h3>
+          <p>Designed and built <a href="https://offon.dev/adventures/blind-by-design/">Blind by Design</a> in May 2026, three hands-on levels that start with OpenFeature and flagd in Java and Spring Boot and end with OpenTelemetry metrics and rolling back a bad fractional rollout. Still open to play.</p>
         </div>
         <div class="cred">
           <h3>Team captain at Dynatrace</h3>
@@ -171,7 +179,7 @@ layout: home
       </figure>
       {% assign upcoming = site.data.talks | where: "section", "upcoming" %}
       {% include talk-list.html items=upcoming %}
-      <p class="past-note">Previously KubeCon NA, Cloud Native Denmark, a keynote at Dutch Cloud Native Day, Devoxx Belgium, KCD Sofia, ContainerDays, KubeCon EU, DevoxxUK, JavaCro, JCON, Cloudland, JNation, and meetups across Europe. The recordings are <a href="https://www.youtube.com/playlist?list=PLaXAUTJVYhCw">on YouTube</a>,
+      <p class="past-note">Previously KubeCon NA, Cloud Native Denmark, a keynote at Dutch Cloud Native Day, Devoxx Belgium, KCD Sofia, ContainerDays, WeAreDevelopers World Congress, KubeCon EU, DevoxxUK, JavaCro, JCON, Cloudland, JNation, and meetups across Europe. The recordings are <a href="https://www.youtube.com/playlist?list=PLaXAUTJVYhCw">on YouTube</a>,
         and several of the live demos run on <a href="https://orange-case.github.io">The Orange Case</a>,
         a motion-controller jousting game wired into OpenFeature and OpenTelemetry.
         <a href="{{ '/talks/' | relative_url }}">Topics, formats, and booking &rarr;</a></p>
