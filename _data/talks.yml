@@ -9,8 +9,9 @@
 #           until it goes live, then takes its date
 # links   : text and url, shown in order
 
-- section: upcoming
-  when: "Dec 2–3, 2026"
+- section: conference
+  year: "2026"
+  when: "Dec 2–3"
   event: "Cloud Native AI Summit"
   where: "Paris"
   title: "Two Agents Walk Into a Bar"
