@@ -9,6 +9,25 @@
 #           until it goes live, then takes its date
 # links   : text and url, shown in order
 
+- section: upcoming
+  when: "Mar 15–18, 2027"
+  event: "KubeCon + CloudNativeCon EU"
+  where: "Barcelona"
+  title: "Agentic Self-Tuning Telemetry with OpenTelemetry and OpenFeature"
+  note: "with Juliano Costa"
+  links:
+    - text: "Session"
+      url: "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/schedule/?id=1355872"
+
+- section: upcoming
+  when: "May 26–28, 2027"
+  event: "DevOps Pro Europe"
+  where: "Riga"
+  title: "Two Standards Walk Into an Agent"
+  links:
+    - text: "Conference"
+      url: "https://devopsproeurope.eu/"
+
 - section: conference
   year: "2026"
   when: "Dec 2–3"
