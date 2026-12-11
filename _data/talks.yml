@@ -74,7 +74,7 @@
   note: "keynote"
   links:
     - text: "Slides"
-      url: "https://schrottner.at/stop-mutating/"
+      url: "https://schrottner.at/slides/2026-10-29-dutch-cloud-native-day-presentation/"
     - text: "Conference"
       url: "https://www.dutchcloudnativeday.nl/"
 
@@ -87,6 +87,8 @@
   links:
     - text: "Recording"
       url: "https://www.youtube.com/watch?v=Ij5RsREpjBg"
+    - text: "Slides"
+      url: "https://schrottner.at/slides/2026-10-06-devoxx-belgium-presentation/"
     - text: "Conference"
       url: "https://devoxx.be/"
 
@@ -97,6 +99,8 @@
   where: "Sofia"
   title: "Your Open Source Standard Is Just Another Lock-In"
   links:
+    - text: "Slides"
+      url: "https://schrottner.at/slides/2026-09-29-kcd-sofia-presentation/"
     - text: "Conference"
       url: "https://kcd.bg/"
 
@@ -112,7 +116,7 @@
     - text: "Recording"
       url: "https://www.youtube.com/watch?v=Ubt5KuE3xh8"
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-09-03-containerdays-presentation/"
 
 - section: conference
   year: "2026"
@@ -139,7 +143,7 @@
     - text: "Recording"
       url: "https://www.youtube.com/watch?v=bIyi5SIw-Lk"
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-05-26-jnation-presentation/"
 
 - section: conference
   year: "2026"
@@ -167,7 +171,7 @@
     - text: "Interview"
       url: "https://www.youtube.com/watch?v=5QXK2SBdcNk"
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-05-06-devoxx-uk-presentation/"
 
 - section: conference
   year: "2026"
@@ -249,7 +253,7 @@
   title: "Fun with Flags"
   links:
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-11-17-amsterdam-jug-presentation/"
 
 - section: meetup
   when: "Sep 2026"
@@ -258,7 +262,7 @@
   title: "Fun with Flags"
   links:
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-09-08-jug-nuremberg-presentation/"
 
 - section: meetup
   when: "Sep 2026"
@@ -268,6 +272,8 @@
   links:
     - text: "Event"
       url: "https://www.meetup.com/vienna-devops-security/"
+    - text: "Slides"
+      url: "https://schrottner.at/slides/2026-09-16-vienna-devops-security-presentation/"
 
 - section: meetup
   when: "Apr 2026"
@@ -278,7 +284,7 @@
     - text: "Event"
       url: "https://www.meetup.com/java-user-group-graz/events/313960173"
     - text: "Slides"
-      url: "https://schrottner.at/openFeatureTalk/"
+      url: "https://schrottner.at/slides/2026-04-29-jug-graz-presentation/"
 
 - section: meetup
   when: "Feb 2026"
