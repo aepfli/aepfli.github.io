@@ -15,6 +15,11 @@ layout: default
     </ul>
     {% endif %}
   </header>
+  {% if page.series == "Left of the Loop" %}
+  <aside class="book-note">
+    <p>This series is turning into a book, and the draft is at <a href="https://leftoftheloop.dev">leftoftheloop.dev</a>.</p>
+  </aside>
+  {% endif %}
   {{ content }}
 </article>
 {% include series.html %}

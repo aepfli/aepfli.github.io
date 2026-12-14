@@ -738,6 +738,17 @@ ul.tags .tag .count { color: var(--muted); margin-left: 0.2rem; }
   font-size: 0.95rem;
 }
 
+.book-note {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent-mark);
+  padding: 0.8rem 1.3rem;
+  border-radius: 10px;
+  margin: 0 0 1.8rem;
+  font-size: 0.95rem;
+}
+.book-note p { margin: 0; }
+
 .series-label { margin: 0 0 0.5rem; color: var(--muted); }
 .series-list { margin: 0; padding-left: 1.2rem; }
 .series-list li { margin: 0.22rem 0; }
