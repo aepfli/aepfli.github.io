@@ -294,7 +294,7 @@ PERFORMANCE.md was written from the `0fac558` run, so its Java throughput row st
 
 ## The relay's idle memory
 
-[OpenFeature Relay](https://github.com/open-feature-forking/openfeature-relay) is a proof of concept, not an official OpenFeature project, for building flag relays like flagd from components, with flagd as the reference implementation.
+[OpenFeature Relay](https://github.com/open-feature-forking/openfeature-relay) is an experimental way to build flagd from components, inspired by the [OpenTelemetry Collector Builder](https://opentelemetry.io/docs/collector/custom-collector/): a manifest lists the components, and the builder compiles a distribution with exactly those in it.
 Its `flagd-wasm` evaluator component runs on the Go wrapper, and its perfcheck measured go/v0.2.0 against go/v0.3.0, which included the memory work.
 Under load, the peak fell 5–15%.
 Idle, with 10 flags, it barely moved: 158 MB and 154 MB, against 24 MB for the native Go build ([issue #324](https://github.com/open-feature/flagd-evaluator/issues/324)).
