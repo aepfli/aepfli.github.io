@@ -11,7 +11,7 @@ author:
 - Simon Schrottner
 series: "Where OpenFeature Goes"
 excerpt_separator: <!--more-->
-date: 2026-12-14 09:00:00 +0100
+date: 2026-12-16 08:00:00 +0100
 ---
 
 > I wrote this post with the help of AI, from the pull requests, issues and benchmark runs in the repository.

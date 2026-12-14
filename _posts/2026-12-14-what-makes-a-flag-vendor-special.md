@@ -40,4 +40,4 @@ A vendor would bring its management approach and its engine, and plug them into 
 ## Collecting notes
 
 I want to explore this in public, and this series is where I collect my notes along the way.
-The next part is a long look at [how flagd-evaluator got fast, and then small]({% post_url 2026-12-14-how-flagd-evaluator-got-fast-and-then-small %}), the first of those pieces.
+The next part, in two days, is a long look at how flagd-evaluator got fast, and then small, the first of those pieces.
