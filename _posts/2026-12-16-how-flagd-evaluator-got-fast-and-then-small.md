@@ -9,7 +9,7 @@ tags:
 - Performance
 author:
 - Simon Schrottner
-series: "Where OpenFeature Goes"
+series: "Where OpenFeature Should Go"
 excerpt_separator: <!--more-->
 date: 2026-12-16 08:00:00 +0100
 ---

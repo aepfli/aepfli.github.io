@@ -13,7 +13,7 @@ Four series hold the longer threads.
 [Left of the Loop]({{ '/series/left-of-the-loop/' | relative_url }}) is a working mental model for how AI shifts the engineering process left, brain-dumped a post at a time.
 [Telemetry on Demand]({{ '/series/telemetry-on-demand/' | relative_url }}) asks what happens when telemetry is decided at runtime, lean by default and turned up where something goes wrong.
 [Dancing the Limbo]({{ '/series/dancing-the-limbo/' | relative_url }}) is an open, ongoing reflection on the in-between, written from inside the uncertainty after a layoff.
-[Where OpenFeature Goes]({{ '/series/where-openfeature-goes/' | relative_url }}) explores how OpenFeature could let flag vendors focus on managing and evaluating flags, with the rest built once and shared.
+[Where OpenFeature Should Go]({{ '/series/where-openfeature-should-go/' | relative_url }}) collects my notes on an OpenFeature that lets flag vendors focus on managing and evaluating flags, with the rest built once and shared.
 
 <ul class="links">
 {% for post in site.posts %}
