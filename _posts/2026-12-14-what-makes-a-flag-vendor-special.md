@@ -6,7 +6,7 @@ tags:
 - flagd
 author:
 - Simon Schrottner
-series: "Where OpenFeature Goes"
+series: "Where OpenFeature Should Go"
 excerpt_separator: <!--more-->
 date: 2026-12-14 08:00:00 +0100
 ---
@@ -26,6 +26,9 @@ flagd fits that picture better than it first looks.
 It is a format and an engine, more than a whole provider, and the format doesn't define the transport, whether that is gRPC, HTTP, or a protocol of your own.
 
 The [OpenFeature Relay README](https://github.com/open-feature-forking/openfeature-relay) names the cost of that: "A vendor that wants OFREP, flag sync, event streams and telemetry for its own flag engine has to build all of it again."
+
+Vendors also differ in what happens around an evaluation, data enrichment and the like.
+OpenFeature already has concepts for that: hooks, event listeners and the Track API.
 
 ## The rest could be standard
 

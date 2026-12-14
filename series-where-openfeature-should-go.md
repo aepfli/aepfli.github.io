@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Where OpenFeature Goes"
-permalink: /series/where-openfeature-goes/
+title: "Where OpenFeature Should Go"
+permalink: /series/where-openfeature-should-go/
 eyebrow: The series
 ---
 
@@ -12,7 +12,7 @@ What is special about each vendor is their approach to managing flags and their 
 
 These posts explore that idea, with experiments like flagd-evaluator and OpenFeature Relay, and collect my notes along the way.
 
-{% assign parts = site.posts | where: "series", "Where OpenFeature Goes" | sort: "date" %}
+{% assign parts = site.posts | where: "series", "Where OpenFeature Should Go" | sort: "date" %}
 <ul class="links">
 {% for part in parts %}
   <li>
