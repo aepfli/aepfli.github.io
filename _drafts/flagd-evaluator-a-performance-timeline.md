@@ -13,7 +13,7 @@ excerpt_separator: <!--more-->
 ---
 
 > I wrote this post with the help of AI, from the pull requests, issues and benchmark runs in the repository.
-> Read it as an easy-to-use summary of my work on flagd-evaluator, the linked sources have the full detail.
+> Read it as an easy-to-use summary of my work on flagd-evaluator, and the linked sources have the full detail.
 
 Every flagd provider carries its own JSON Logic evaluator, one per language, and they don't always agree.
 [flagd-evaluator](https://github.com/open-feature/flagd-evaluator) replaces them with one Rust core and thin wrappers for Go, Java, .NET, JavaScript and Python.
