@@ -9,6 +9,7 @@ author:
 - Simon Schrottner
 series: "Where OpenFeature Should Go"
 excerpt_separator: <!--more-->
+date: 2026-12-18 08:00:00 +0100
 ---
 
 > I wrote this post with the help of AI, from my proposal for a provider toolkit.
