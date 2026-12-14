@@ -12,7 +12,7 @@ excerpt_separator: <!--more-->
 ---
 
 > I wrote this post with the help of AI, from my proposal for a provider toolkit.
-> Read it as an easy-to-use summary of the idea, the proposal itself goes deeper into the contracts and the runtime rules.
+> Read it as an easy-to-use summary of the idea, which is still taking shape.
 
 Every OpenFeature provider re-implements the same runtime: connection handling, retries, change events, staleness, caching and telemetry.
 Only a few things differ per vendor: how flag data arrives, how it gets evaluated, and where outbound data goes.
