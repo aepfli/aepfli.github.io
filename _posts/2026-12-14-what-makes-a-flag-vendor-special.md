@@ -43,6 +43,7 @@ A vendor would bring its management approach and its engine, and plug them into 
 The benefit goes beyond saving work.
 As a community, we can harden the transports together, instead of every vendor running into the same issues again.
 OpenFeature would provide the tools to build your own solution, in a hardened way, and you pick the tools for your job.
+It's a collaborative effort to get the basics running, and it still holds the door open for innovative approaches, just without the moat.
 
 ## Collecting notes
 
