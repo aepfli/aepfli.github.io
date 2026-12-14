@@ -12,8 +12,8 @@ author:
 excerpt_separator: <!--more-->
 ---
 
-> This post was written with the help of AI, from the pull requests, issues and benchmark runs in the repository.
-> Read it as an easy-to-use summary of my work on flagd-evaluator, and follow the links for the full detail.
+> I wrote this post with the help of AI, from the pull requests, issues and benchmark runs in the repository.
+> Read it as an easy-to-use summary of my work on flagd-evaluator, the linked sources have the full detail.
 
 Every flagd provider carries its own JSON Logic evaluator, one per language, and they don't always agree.
 [flagd-evaluator](https://github.com/open-feature/flagd-evaluator) replaces them with one Rust core and thin wrappers for Go, Java, .NET, JavaScript and Python.
@@ -46,8 +46,7 @@ Every provider that evaluates in-process needs an implementation of all of it: j
 
 Five implementations of the same semantics drift.
 An analysis linked from [fork issue #108](https://github.com/open-feature-forking/flagd-evaluator/issues/108) lists the differences it found: the JavaScript `fractional` divided the hash by `2^31` where the others used `2^31 - 1`, semver parsing differed, and custom operators returned `false` on an error in one language and `null` in another.
-None of these is dramatic on its own.
-Each of them is a flag that buckets a user differently depending on which language served the request.
+None of these is dramatic on its own, but each one can bucket the same user differently depending on which language served the request.
 
 ## The idea: one core, thin wrappers
 
@@ -62,7 +61,6 @@ On top of that, the core runs the Gherkin scenarios of the [flagd testbed](https
 ## Others got there first
 
 Two other projects compile their flag evaluation once and embed it in their providers.
-
 Spotify's [Confidence](https://confidence.spotify.com/) open-sourced [confidence-resolver](https://github.com/spotify/confidence-resolver), Apache-2.0 licensed and marked beta, described in its README as "the Confidence flag resolver implemented in Rust, local-resolve OpenFeature Providers and edge-compatible resolver runnables".
 Its [local resolver docs](https://confidence.spotify.com/docs/flags/local-resolver) explain the model: "The provider fetches all flag and segment state from Confidence and stores it locally. Flag evaluations happen in-process."
 The Go provider runs the WASM resolver on wazero, the Java provider on Chicory and the Python provider on wasmtime, while the Rust provider uses the resolver natively.
@@ -72,13 +70,13 @@ It arrived with [PR #3413](https://github.com/thomaspoignant/go-feature-flag/pul
 
 Same idea, same motivation.
 What differs for flagd-evaluator is what it evaluates and how it checks itself: flagd's own semantics and custom operators, one golden file that every wrapper has to match plus the flagd testbed, and an integration picked per language by benchmark, which is how Python ended up with a native binding instead of WASM.
-More on that further down.
 
 ## One repository, real artifacts
 
 The core, all five wrappers, the golden results and the Gherkin tests live in one repository, so a change to the core and its effect on every wrapper land in the same pull request.
 The WASM module is committed, and [CONTRIBUTING.md](https://github.com/open-feature/flagd-evaluator/blob/main/CONTRIBUTING.md) is strict about it: after changing Rust code, a dependency, the build flags or the toolchain, "copy it to the committed `flagd_evaluator.wasm` and `go/flagd_evaluator.wasm` in the same PR. The `wasm-staleness` job of the CI workflow fails when either differs from its own build."
-That only works because the build is reproducible: the toolchain is pinned and [#123](https://github.com/open-feature/flagd-evaluator/pull/123) remaps local paths out of the binary, "so the same commit builds a byte-identical WASM on every machine".
+That only works because the build is reproducible.
+The toolchain is pinned, and [#123](https://github.com/open-feature/flagd-evaluator/pull/123) remaps local paths out of the binary, "so the same commit builds a byte-identical WASM on every machine".
 
 The wrappers get released as packages of their own language.
 Go was the first, and it needed a detail I didn't know before: as [#127](https://github.com/open-feature/flagd-evaluator/pull/127) puts it, "Go resolves a module in a subdirectory only from tags prefixed with that directory", so the module is tagged `go/v0.3.0` and not `flagd-evaluator-go-v0.3.0`, which `go get` would ignore.
@@ -100,7 +98,8 @@ The module imported seven wasm-bindgen functions it expected a JavaScript host t
 The fix got the module down to zero imports, for a while.
 
 A week later, a one-line commit switched on SIMD in the `wasm-opt` release step.
-It didn't survive: a year later [#106](https://github.com/open-feature/flagd-evaluator/pull/106) removed `wasm-opt` from the release, because "with `-O3` it inserted v128 instructions that Endive Redline can't compile", and today the build turns SIMD off explicitly.
+It didn't survive.
+A year later, [#106](https://github.com/open-feature/flagd-evaluator/pull/106) removed `wasm-opt` from the release, because "with `-O3` it inserted v128 instructions that Endive Redline can't compile", and today the build turns SIMD off explicitly.
 
 The first real numbers came with the Java library in [fork #57](https://github.com/open-feature-forking/flagd-evaluator/pull/57) on January 1, measured with JMH (the PR doesn't say on which machine):
 
@@ -126,8 +125,7 @@ The second trick is to stop sending context the rule never reads.
 For a 1,000-attribute context and a rule that checks two fields, the context JSON "shrinks from ~50KB to ~200 bytes", and the large-context targeting benchmark went from 2,935 µs to 17.9 µs.
 Before that change, the WASM evaluator had been five times slower than json-logic-java on large contexts, because it serialized every attribute, copied it into WASM memory and parsed it in Rust, and only then looked at two of them.
 
-The same idea came back later in other places.
-In December 2026, [#98](https://github.com/open-feature/flagd-evaluator/pull/98) filtered the context in the Python binding before converting it, and a targeting rule with 106 attributes went from 27.0 µs to 0.64 µs.
+The same idea came back in December 2026, when [#98](https://github.com/open-feature/flagd-evaluator/pull/98) filtered the context in the Python binding before converting it, and a targeting rule with 106 attributes went from 27.0 µs to 0.64 µs.
 [#101](https://github.com/open-feature/flagd-evaluator/pull/101) did it in the native Rust API and fixed the key extraction on the way, which had dropped keys that a rule reads through a dynamic `var`, `missing` or dotted paths.
 
 The wrappers for Go, .NET and JavaScript arrived in February too, and with them the cross-language benchmark comparison, fork #101, which later moved to #61 and is what every later change got measured against.
@@ -169,7 +167,7 @@ Keeping a thread on the instance it used last, plus fewer copies, took U2 to 0.6
 Every evaluation used to return a JSON object with value, variant, reason and error code, which the host then parsed.
 [#138](https://github.com/open-feature/flagd-evaluator/pull/138) replaced it with a single `i32`: a few bits for the reason, a few for the error code, and 24 bits for the index of the variant.
 The host builds a variant table once when the configuration loads and turns the index back into a value with it.
-Why 24 bits and not 16: "2^24 distinct variant names take more than the 100 MB `MAX_CONFIG_BYTES`", so no loadable configuration can overflow it, and there is no overflow path to test.
+The index gets 24 bits and not 16 because "2^24 distinct variant names take more than the 100 MB `MAX_CONFIG_BYTES`", so no loadable configuration can overflow it, and there is no overflow path to test.
 
 Every wrapper adopted it in its own PR, each measured on a busy machine, so these are ratios against the PR before:
 
@@ -265,7 +263,7 @@ The largest step was sharing one compiled rule between flags with the same rule 
 A new `load_flags` export goes over the flags once, writes each flag's response entry and drops the parsed flag, so the instance keeps only what evaluation needs.
 Every update now loads in a fresh instance spawned from a validator image, an instance with the schema already compiled and no flags in it.
 Reloads used to ratchet up from 260 to 378 pages after five of them, and now stay at 140.
-Small updates got faster as a side effect, because the loader no longer compiles the schema: updating 5 flags went from 9.82 ms to 1.08 ms.
+Small updates got faster as a side effect, because the loader no longer compiles the schema, and updating 5 flags went from 9.82 ms to 1.08 ms.
 
 **#319** shrank the WASM shadow stack from 1 MiB to 512 KiB, which saves 8 pages in every instance.
 That needed a lower `MAX_RULE_DEPTH`, 20 instead of 40, because schema validation was the only path that used more than half of the stack.
@@ -287,7 +285,7 @@ Compile-cache mode, the default in Go, Java and .NET, lands at 50 MB in Go and 6
 
 At `0fac558`, Java's U7 was 1.01 M/s with 16 threads and 1.28 M/s with one, so more threads made it slower ([issue #321](https://github.com/open-feature/flagd-evaluator/issues/321)).
 That points at something shared serializing the calls, and async-profiler found it: 87% of the benchmark threads' wall time was parked on the pool's single `ReentrantLock`, which every evaluation took twice.
-The critical section was short, but at 16 threads the threads convoyed on it.
+The critical section was short, but 16 threads convoyed on it.
 
 [#323](https://github.com/open-feature/flagd-evaluator/pull/323) replaced it with lock-free slots, each on its own cache line, claimed with a compare-and-set, and each thread tries the slot it used last first.
 The lock only comes back when no instance is free.
@@ -309,7 +307,7 @@ A test harness showed 141 MiB right after `NewFlagEvaluator` returned and 48.5 M
 [#325](https://github.com/open-feature/flagd-evaluator/pull/325) calls `debug.FreeOSMemory()` once after a cold compile, only when the compilation actually allocated more than 32 MiB, with an option to turn it off.
 In the relay's perfcheck, built against a first version of that branch, idle memory with 100 flags went from 154 MB to 65 MB, median of three rounds, level with the released flagd at 65 MB.
 With 10,000 flags it gains nothing at idle, and the PR says it can't rule out a small regression in the 10,000-flag streams scenario either.
-Pull request #325 is still open, so this one is a measured result that hasn't shipped yet.
+Pull request #325 is still open, so this is measured and not shipped.
 
 ## What's still open
 
