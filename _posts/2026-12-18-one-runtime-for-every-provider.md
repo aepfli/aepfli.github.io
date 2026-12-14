@@ -22,7 +22,7 @@ This is a proposal for a provider toolkit that fixes the runtime once and makes 
 
 <!--more-->
 
-In the [first part of this series]({% post_url 2026-12-14-what-makes-a-flag-vendor-special %}) I listed three pieces that could be built once and shared, and the third was "maybe a generic provider".
+In the [first part of this series]({{ site.url }}{% post_url 2026-12-14-what-makes-a-flag-vendor-special %}) I listed three pieces that could be built once and shared, and the third was "maybe a generic provider".
 This post is what that could look like.
 
 *This is my idea, and I don't know yet where it should be discussed or where it should live, as an OFEP, as a prototype in one of the OpenFeature repositories, or somewhere else. If you have thoughts on that, or on the design, I'd like to hear them.*
