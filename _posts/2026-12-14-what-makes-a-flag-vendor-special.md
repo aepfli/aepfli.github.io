@@ -40,6 +40,10 @@ I see three pieces that could be built once and shared:
 
 A vendor would bring its management approach and its engine, and plug them into the parts everybody shares.
 
+The benefit goes beyond saving work.
+As a community, we can harden the transports together, instead of every vendor running into the same issues again.
+OpenFeature would provide the tools to build your own solution, in a hardened way, and you pick the tools for your job.
+
 ## Collecting notes
 
 I want to explore this in public, and this series is where I collect my notes along the way.
