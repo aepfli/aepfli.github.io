@@ -82,9 +82,12 @@ Go was the first, and it needed a detail I didn't know before: as [#127](https:/
 [#129](https://github.com/open-feature/flagd-evaluator/pull/129) gave every package the same pattern, and [#130](https://github.com/open-feature/flagd-evaluator/pull/130) released only Go for now, keeping the others unreleased "until we decide to publish them".
 The relay I measure further down pins `go/v0.3.0` like any other Go dependency.
 
-GO Feature Flag went the other way and publishes its WASM files to a separate [wasm-releases](https://github.com/go-feature-flag/wasm-releases) repository, which its providers load as a Git submodule.
+Copying the `.wasm` file into each SDK repository was the obvious alternative, and the reason I didn't is versions.
+WASM has no artifact storage that every language can consume, so a copied module is a file without a version, and after a few updates nobody can say which evaluator a given SDK is running.
+With one repository, the evaluator ships inside a package of the language, the Go module today and the other languages' packages once they're published, so the version of that dependency tells you which evaluator you have, anywhere in your stack.
+Updating it is an ordinary dependency bump, which Renovate opens on its own.
 
-[TODO: Simon: why a monorepo with per-language artifacts and not a .wasm copied into each SDK repository. Nothing in the repository writes this reasoning down beyond the staleness check and the release config above.]
+GO Feature Flag went the other way and publishes its WASM files to a separate [wasm-releases](https://github.com/go-feature-flag/wasm-releases) repository, which its providers load as a Git submodule.
 
 ## December 2025: the first WASM and what it cost
 
