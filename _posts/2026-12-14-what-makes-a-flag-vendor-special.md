@@ -27,6 +27,9 @@ It is a format and an engine, more than a whole provider, and the format doesn't
 
 The [OpenFeature Relay README](https://github.com/open-feature-forking/openfeature-relay) names the cost of that: "A vendor that wants OFREP, flag sync, event streams and telemetry for its own flag engine has to build all of it again."
 
+Vendors also differ in what happens around an evaluation, data enrichment and the like.
+OpenFeature already has concepts for that: hooks, event listeners and the Track API.
+
 ## The rest could be standard
 
 I see three pieces that could be built once and shared:
