@@ -80,7 +80,7 @@ That only works because the build is reproducible: the toolchain is pinned and [
 The wrappers get released as packages of their own language.
 Go was the first, and it needed a detail I didn't know before: as [#127](https://github.com/open-feature/flagd-evaluator/pull/127) puts it, "Go resolves a module in a subdirectory only from tags prefixed with that directory", so the module is tagged `go/v0.3.0` and not `flagd-evaluator-go-v0.3.0`, which `go get` would ignore.
 [#129](https://github.com/open-feature/flagd-evaluator/pull/129) gave every package the same pattern, and [#130](https://github.com/open-feature/flagd-evaluator/pull/130) released only Go for now, keeping the others unreleased "until we decide to publish them".
-The relay I measure further down pins `go/v0.3.0` like any other Go dependency.
+The relay I measure further down pins `github.com/open-feature/flagd-evaluator/go v0.3.0` in its `go.mod` like any other Go dependency.
 
 Copying the `.wasm` file into each SDK repository was the obvious alternative, and the reason I didn't is versions.
 WASM has no artifact storage that every language can consume, so a copied module is a file without a version, and after a few updates nobody can say which evaluator a given SDK is running.
@@ -294,8 +294,8 @@ PERFORMANCE.md was written from the `0fac558` run, so its Java throughput row st
 
 ## The relay's idle memory
 
-The relay I've been building on the Go wrapper measured go/v0.2.0 against go/v0.3.0, which included the memory work.
-[TODO: Simon: one line on what the relay is, and a link if it is public.]
+[OpenFeature Relay](https://github.com/open-feature-forking/openfeature-relay) is a proof of concept, not an official OpenFeature project, for building flag relays like flagd from components, with flagd as the reference implementation.
+Its `flagd-wasm` evaluator component runs on the Go wrapper, and its perfcheck measured go/v0.2.0 against go/v0.3.0, which included the memory work.
 Under load, the peak fell 5–15%.
 Idle, with 10 flags, it barely moved: 158 MB and 154 MB, against 24 MB for the native Go build ([issue #324](https://github.com/open-feature/flagd-evaluator/issues/324)).
 
