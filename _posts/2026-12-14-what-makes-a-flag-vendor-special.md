@@ -22,6 +22,9 @@ In the end, what is special about each vendor is two things: their approach to m
 The rest looks the same from vendor to vendor.
 Everybody uses the same transport and the same ways of communicating, and only the evaluation and the format of the flags differ.
 
+flagd fits that picture better than it first looks.
+It is a format and an engine, more than a whole provider, and the format doesn't define the transport, whether that is gRPC, HTTP, or a protocol of your own.
+
 The [OpenFeature Relay README](https://github.com/open-feature-forking/openfeature-relay) names the cost of that: "A vendor that wants OFREP, flag sync, event streams and telemetry for its own flag engine has to build all of it again."
 
 ## The rest could be standard
