@@ -12,6 +12,9 @@ author:
 excerpt_separator: <!--more-->
 ---
 
+> This post was written with the help of AI, from the pull requests, issues and benchmark runs in the repository.
+> Read it as an easy-to-use summary of my work on flagd-evaluator, and follow the links for the full detail.
+
 Every flagd provider carries its own JSON Logic evaluator, one per language, and they don't always agree.
 [flagd-evaluator](https://github.com/open-feature/flagd-evaluator) replaces them with one Rust core and thin wrappers for Go, Java, .NET, JavaScript and Python.
 The first WebAssembly version was about 200 times slower than the native Java evaluator on the simplest flag.
