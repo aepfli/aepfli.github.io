@@ -1140,7 +1140,8 @@ ul.tags .tag .count { color: var(--muted); margin-left: 0.2rem; }
 .stage-figure { margin: 1.6rem 0 0; }
 
 .stage-figure img,
-.stage-photos img {
+.stage-photos img,
+.photo-pair img {
   display: block;
   width: 100%;
   border: 1px solid var(--rule);
@@ -1148,6 +1149,69 @@ ul.tags .tag .count { color: var(--muted); margin-left: 0.2rem; }
 }
 
 .stage-figure img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+.photo-pair img { height: auto; }
+
+/* A section with a photo behind it, like the "How I work" band. The dark
+   palette is set on the section itself, so everything inside reads light on
+   the image in both themes. */
+.home-section.photo-band {
+  --paper:       #14120f;
+  --surface:     rgba(27, 24, 20, 0.84);
+  --ink:         #efe7d7;
+  --muted:       #cbc0b0;
+  --rule:        rgba(240, 232, 215, 0.2);
+  --rule-soft:   rgba(240, 232, 215, 0.14);
+  --accent:      #eb9a4f;
+  --accent-mark: #eb9a4f;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-top: 0;
+  background: var(--band);
+  color: var(--ink);
+}
+
+.home-section.photo-band + .home-section { border-top: 0; }
+
+.photo-band > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.82) contrast(1.02);
+  z-index: -2;
+}
+
+.photo-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(16, 13, 10, 0.8);
+}
+
+/* The contact photo keeps its sky clear and darkens toward the box. */
+#contact.photo-band { padding-top: 17rem; }
+#contact.photo-band > img { object-position: 30% 40%; }
+#contact.photo-band::before {
+  background: linear-gradient(to bottom,
+    rgba(16, 13, 10, 0.12) 0%,
+    rgba(16, 13, 10, 0.3) 40%,
+    rgba(16, 13, 10, 0.82) 100%);
+}
+
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+}
+
+@media (max-width: 34rem) {
+  .photo-pair { grid-template-columns: 1fr; }
+}
 .stage-figure figcaption { margin-top: 0.7rem; }
 
 .stage-photos {

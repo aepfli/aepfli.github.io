@@ -39,3 +39,8 @@ The ambassador roles, speaking badges, and courses are verified [on Credly](http
 ## Outside work
 
 Family. Sport climbing instructor with the Alpenverein, running kids' courses where the real curriculum is confidence and trust. Founder and chair of *Togtrama*, a community social club in Frohnleiten that runs open-air cinemas, markets, and village events on volunteer enthusiasm alone. Cooking, the more questionable the method the better. And the outdoors, where I'm happiest away from a screen.
+
+<div class="photo-pair">
+  <img src="{{ '/assets/outdoors/woodpile.jpg' | relative_url }}" width="1600" height="1067" loading="lazy" alt="Seen from behind, one boot up on a pile of split firewood in an autumn forest, a chainsaw resting on the logs">
+  <img src="{{ '/assets/outdoors/causeway.jpg' | relative_url }}" width="1600" height="1067" loading="lazy" alt="A line of cyclists on a path along a lagoon causeway, the last bike pulling a loaded trailer">
+</div>

@@ -112,7 +112,8 @@ layout: home
   </div>
 </section>
 
-<section class="home-section" id="evidence">
+<section class="home-section photo-band" id="evidence">
+  <img src="{{ '/assets/outdoors/via-ferrata-wall.jpg' | relative_url }}" width="2000" height="1000" loading="lazy" alt="A limestone wall crossed by the steel cables of a via ferrata, with one climber small on the face">
   <div class="wrap">
     <div class="rail"><p class="eyebrow">Track record</p></div>
     <div>
@@ -197,7 +198,8 @@ layout: home
   </div>
 </section>
 
-<section class="home-section" id="contact">
+<section class="home-section photo-band" id="contact">
+  <img src="{{ '/assets/outdoors/kite.jpg' | relative_url }}" width="2400" height="1200" loading="lazy" alt="A child seen from behind on an empty beach at sunset, flying a kite on a long line">
   <div class="wrap">
     <div class="rail"><p class="eyebrow">Contact</p></div>
     <div>
