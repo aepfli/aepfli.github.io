@@ -1165,7 +1165,7 @@ ul.tags .tag .count { color: var(--muted); margin-left: 0.2rem; }
 
 /* The contact photo keeps its sky clear and darkens toward the box. */
 #contact.photo-band { padding-top: 17rem; }
-#contact.photo-band > img { object-position: center 40%; }
+#contact.photo-band > img { object-position: 30% 40%; }
 #contact.photo-band::before {
   background: linear-gradient(to bottom,
     rgba(16, 13, 10, 0.12) 0%,
