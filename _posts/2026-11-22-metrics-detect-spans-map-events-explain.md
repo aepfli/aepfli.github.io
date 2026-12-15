@@ -12,6 +12,12 @@ author:
 series: "Telemetry on Demand"
 excerpt_separator: <!--more-->
 date: 2026-11-22 08:00:00 +0100
+image:
+  path: /assets/posts/metrics-detect-spans-map.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A view from a rocky ledge over a wide valley, with a river and a town far below."
 ---
 
 *Another braindump, and still a theory. I'd like to hear where it breaks.*

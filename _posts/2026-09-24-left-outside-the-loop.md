@@ -9,6 +9,12 @@ author:
 - Simon Schrottner
 excerpt_separator: <!--more-->
 date: 2026-09-24 08:00:00 +0200
+image:
+  path: /assets/posts/left-outside-the-loop.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A frost-covered fence in the snow at dusk, under a purple sky."
 ---
 
 My series and my book still leave a bitter taste.
