@@ -2,12 +2,7 @@
 layout: default
 ---
 <article>
-  {% if page.image.path %}
-  <div class="post-hero">
-    <img src="{{ page.image.path | relative_url }}"{% if page.image.width %} width="{{ page.image.width }}" height="{{ page.image.height }}"{% endif %} alt="{{ page.image.alt | escape }}">
-    {% if page.image.credit %}<p class="post-hero-credit">Photo: {{ page.image.credit }}</p>{% endif %}
-  </div>
-  {% endif %}
+  {%- capture post_head %}
   <header class="page-head">
     <p class="eyebrow">{% if page.series %}{{ page.series }}{% else %}Writing{% endif %}</p>
     <h1>{{ page.title }}</h1>
@@ -21,6 +16,18 @@ layout: default
     </ul>
     {% endif %}
   </header>
+  {%- endcapture %}
+  {% if page.image.path %}
+  <div class="post-hero">
+    <img src="{{ page.image.path | relative_url }}"{% if page.image.width %} width="{{ page.image.width }}" height="{{ page.image.height }}"{% endif %} alt="{{ page.image.alt | escape }}">
+    {% if page.image.credit %}<p class="post-hero-credit">Photo: {{ page.image.credit }}</p>{% endif %}
+    <div class="post-hero-inner">
+    {{ post_head }}
+    </div>
+  </div>
+  {% else %}
+  {{ post_head }}
+  {% endif %}
   {% if page.series == "Left of the Loop" %}
   <aside class="book-note">
     <p>This series is turning into a book, and the draft is at <a href="https://leftoftheloop.dev">leftoftheloop.dev</a>.</p>
