@@ -8,11 +8,11 @@ author:
 - Simon Schrottner
 series: "Where OpenFeature Should Go"
 image:
-  path: /assets/posts/what-makes-a-flag-vendor-special.jpg
+  path: /assets/posts/flag-vendor-barrels.jpg
   width: 1600
   height: 900
   credit: Simon Schrottner
-  alt: "A narrow cobbled lane beside an old wall built from stones of every shape and color."
+  alt: "Old wine barrels lined up in a vaulted stone cellar."
 excerpt_separator: <!--more-->
 date: 2026-12-14 08:00:00 +0100
 ---

@@ -11,6 +11,12 @@ author:
 series: "Left of the Loop"
 excerpt_separator: <!--more-->
 date: 2026-07-24 09:00:00 +0200
+image:
+  path: /assets/posts/the-hestia.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "Flames burning bright over glowing embers."
 ---
 
 > *A hearth fire required no priest, no temple, no calendar date. It required a fire and a household. When a city sent settlers to found a colony, they didn't design a new fire from scratch. They carried an ember from the one already burning at home.*

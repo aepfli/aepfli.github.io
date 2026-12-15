@@ -11,6 +11,12 @@ author:
 series: "Telemetry on Demand"
 excerpt_separator: <!--more-->
 date: 2026-06-12 09:00:00 +0200
+image:
+  path: /assets/posts/adaptive-observability.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A weeping willow hung with hundreds of small lights."
 ---
 
 We instrument everything and hope something useful comes out.

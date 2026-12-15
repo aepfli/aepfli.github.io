@@ -12,6 +12,12 @@ author:
 series: "Telemetry on Demand"
 excerpt_separator: <!--more-->
 date: 2026-11-13 08:00:00 +0100
+image:
+  path: /assets/posts/incidents-are-timeframes.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "Dawn breaking over a frosty plain, with mist lying low on the ground."
 ---
 
 *A braindump, and a theory I'm still testing. I'm writing it down to think it through, and I'd like to hear where it breaks.*

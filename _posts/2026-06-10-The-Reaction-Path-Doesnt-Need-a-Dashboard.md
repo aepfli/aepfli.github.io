@@ -11,6 +11,12 @@ author:
 series: "Telemetry on Demand"
 excerpt_separator: <!--more-->
 date: 2026-06-10 09:00:00 +0200
+image:
+  path: /assets/posts/the-reaction-path.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "Green and purple light trails drawn in a long exposure against a black night."
 ---
 
 Observability tooling was built for humans.

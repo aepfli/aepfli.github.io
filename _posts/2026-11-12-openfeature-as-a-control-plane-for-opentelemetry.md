@@ -10,6 +10,12 @@ author:
 series: "Telemetry on Demand"
 excerpt_separator: <!--more-->
 date: 2026-11-12 18:00:00 -0700
+image:
+  path: /assets/posts/openfeature-as-a-control-plane.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A tunnel of blue and white lights hanging from a dark ceiling."
 ---
 
 Today, on the last day of [KubeCon + CloudNativeCon NA](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) in Salt Lake City, [Juliano Costa](https://jcosta.dev/talks/) and I gave a talk together.
