@@ -8,6 +8,12 @@ tags:
 author:
 - Simon Schrottner
 series: "Where OpenFeature Should Go"
+image:
+  path: /assets/posts/one-runtime-for-every-provider.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "Square wooden paving blocks, laid end grain up in a running pattern."
 excerpt_separator: <!--more-->
 date: 2026-12-18 08:00:00 +0100
 ---
