@@ -78,9 +78,6 @@ layout: home
         <li>Other people's confidence <span class="pivot">even over</span> my name on it.</li>
       </ul>
       <p class="section-lead">Each one costs me something I also want. <a href="{{ '/about/' | relative_url }}">How I got here &rarr;</a></p>
-      <figure class="photo-figure">
-        <img src="{{ '/assets/outdoors/via-ferrata-wall.jpg' | relative_url }}" width="1600" height="800" loading="lazy" alt="A limestone wall crossed by the steel cables of a via ferrata, with one climber small on the face">
-      </figure>
     </div>
   </div>
 </section>
@@ -115,7 +112,8 @@ layout: home
   </div>
 </section>
 
-<section class="home-section" id="evidence">
+<section class="home-section photo-band" id="evidence">
+  <img src="{{ '/assets/outdoors/via-ferrata-wall.jpg' | relative_url }}" width="2000" height="1000" loading="lazy" alt="A limestone wall crossed by the steel cables of a via ferrata, with one climber small on the face">
   <div class="wrap">
     <div class="rail"><p class="eyebrow">Track record</p></div>
     <div>
@@ -200,13 +198,11 @@ layout: home
   </div>
 </section>
 
-<section class="home-section" id="contact">
+<section class="home-section photo-band" id="contact">
+  <img src="{{ '/assets/outdoors/kite.jpg' | relative_url }}" width="2400" height="1200" loading="lazy" alt="A child seen from behind on an empty beach at sunset, flying a kite on a long line">
   <div class="wrap">
     <div class="rail"><p class="eyebrow">Contact</p></div>
     <div>
-      <figure class="photo-figure">
-        <img src="{{ '/assets/outdoors/kite.jpg' | relative_url }}" width="1600" height="800" loading="lazy" alt="A child seen from behind on an empty beach at sunset, flying a kite on a long line">
-      </figure>
       <div class="contact-box">
         <div>
           <h2>Start a conversation</h2>
