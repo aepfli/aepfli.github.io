@@ -2,6 +2,12 @@
 layout: default
 ---
 <article>
+  {% if page.image.path %}
+  <figure class="post-hero">
+    <img src="{{ page.image.path | relative_url }}"{% if page.image.width %} width="{{ page.image.width }}" height="{{ page.image.height }}"{% endif %} alt="{{ page.image.alt | escape }}">
+    {% if page.image.credit %}<figcaption>Photo: {{ page.image.credit }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
   <header class="page-head">
     <p class="eyebrow">{% if page.series %}{{ page.series }}{% else %}Writing{% endif %}</p>
     <h1>{{ page.title }}</h1>

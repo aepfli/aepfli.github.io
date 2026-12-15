@@ -10,6 +10,12 @@ tags:
 author:
 - Simon Schrottner
 series: "Where OpenFeature Should Go"
+image:
+  path: /assets/posts/how-flagd-evaluator-got-fast.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A climber in a yellow helmet sits on a via ferrata ledge, reading a route guide, above a forested valley."
 excerpt_separator: <!--more-->
 date: 2026-12-16 08:00:00 +0100
 ---
