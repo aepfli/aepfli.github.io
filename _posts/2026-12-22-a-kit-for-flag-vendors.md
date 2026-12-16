@@ -58,6 +58,7 @@ Bigger vendors may read it as a threat or as a relief, and that's a question for
 If the kit works, some of what vendors sell today stops being a selling point.
 Evaluation speed is the same for everyone on the shared layers, and supporting one language or twenty becomes a build step instead of a roadmap.
 What's left to compete on is the product, the quality of the UI, how easy flags are to manage, and how well it fits into the systems a team already runs.
+So the question for every vendor is whether the transport is its business value, or whether it brings more to the table.
 How much vendors want that is the real test of collaboration, because it asks them to give up arguments they sell with today.
 
 ## What has to hold first
