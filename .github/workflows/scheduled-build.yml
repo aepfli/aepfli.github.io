@@ -6,10 +6,10 @@ name: Scheduled Pages rebuild
 
 on:
   schedule:
-    # 07:05 UTC ~= 09:05 Vienna (CEST) — primary, just after 09:00 post times
-    - cron: "5 7 * * *"
-    # 11:00 UTC — midday safety net in case the morning run is delayed/skipped
-    - cron: "0 11 * * *"
+    # Hourly from 07:05 to 15:05 UTC. Post times are 07:00 or 08:00 UTC, and
+    # GitHub runs scheduled workflows late or skips them under load, so one or
+    # two runs a day weren't enough (on 2026-12-16 the 07:05 run never came).
+    - cron: "5 7-15 * * *"
   workflow_dispatch:
 
 permissions:

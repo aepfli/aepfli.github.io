@@ -15,7 +15,7 @@ image:
   credit: Simon Schrottner
   alt: "A wooden boardwalk running straight toward a town, its planks converging in the distance."
 excerpt_separator: <!--more-->
-date: 2026-12-18 08:00:00 +0100
+date: 2026-12-20 08:00:00 +0100
 ---
 
 > I wrote this post with the help of AI, from my proposal for a provider toolkit.
