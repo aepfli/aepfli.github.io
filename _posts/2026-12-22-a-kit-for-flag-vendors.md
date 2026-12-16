@@ -55,6 +55,11 @@ The value of a flag vendor is in management, the UI, analytics and experiments, 
 A shared kit takes away the cost of building SDKs in many languages, which helps smaller vendors and OpenFeature users most.
 Bigger vendors may read it as a threat or as a relief, and that's a question for the community, not one I can settle in code.
 
+If the kit works, some of what vendors sell today stops being a selling point.
+Evaluation speed is the same for everyone on the shared layers, and supporting one language or twenty becomes a build step instead of a roadmap.
+What's left to compete on is the product, the quality of the UI, how easy flags are to manage, and how well it fits into the systems a team already runs.
+How much vendors want that is the real test of collaboration, because it asks them to give up arguments they sell with today.
+
 ## What has to hold first
 
 Four things decide whether this goes anywhere:
