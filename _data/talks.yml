@@ -10,6 +10,44 @@
 # links   : text and url, shown in order
 
 - section: upcoming
+  when: "Jan 13, 2027"
+  event: ".NET Stammtisch Linz"
+  where: "Linz"
+  title: "Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches"
+  links:
+    - text: "Event"
+      url: "https://www.meetup.com/net-stammtisch-linz/events/317844830/"
+
+- section: upcoming
+  when: "Jan 27, 2027"
+  event: "Cloud Native Computing Meetup"
+  where: "Zürich"
+  title: "Two Standards Walk Into an Agent: Runtime Agent Control with OpenTelemetry and OpenFeature"
+  links:
+    - text: "Event"
+      url: "https://www.meetup.com/cloud-native-computing-switzerland/events/317296484"
+
+- section: upcoming
+  when: "Jan 30–31, 2027"
+  event: "FOSDEM"
+  where: "Brussels"
+  title: "OpenFeature as a Control Plane for OpenTelemetry"
+  note: "with Juliano Costa, Monitoring and Observability devroom"
+  links:
+    - text: "Conference"
+      url: "https://fosdem.org/2027/"
+
+- section: upcoming
+  when: "Feb 10–11, 2027"
+  event: "ContainerDays London"
+  where: "London"
+  title: "OpenFeature as a Control Plane for OpenTelemetry"
+  note: "with Juliano Costa"
+  links:
+    - text: "Conference"
+      url: "https://www.containerdays.io/containerdays-london-2027/"
+
+- section: upcoming
   when: "Mar 15–18, 2027"
   event: "KubeCon + CloudNativeCon EU"
   where: "Barcelona"
