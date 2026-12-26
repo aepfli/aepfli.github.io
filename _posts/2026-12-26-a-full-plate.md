@@ -7,6 +7,12 @@ tags:
 author:
 - Simon Schrottner
 series: "Dancing the Limbo"
+image:
+  path: /assets/posts/a-full-plate-dawn.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "A frost-covered fence above a steaming lake at sunrise, with snowy hills on the horizon."
 excerpt_separator: <!--more-->
 date: 2026-12-26 08:00:00 +0100
 ---
