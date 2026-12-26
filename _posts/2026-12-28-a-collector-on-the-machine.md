@@ -49,7 +49,9 @@ In theory.
 ## Where I am with this
 
 All of this is theory, and it is way out of my domain.
-I know OpenTelemetry, I don't know tractors.
+The closest I have been was about 13 years ago, when I worked with CAMOS and Sledenje.
+They had devices installed in vehicles, waste disposal trucks, police cars, and others, which read from the CAN bus and sent the data to a backend.
+That was long before OpenTelemetry existed, and I have not looked at how it is done since.
 There are probably good reasons why things are the way they are, bandwidth, hardware, certification, and I would like to hear them.
 
 So I am currently trying to find companies to just chitchat with, to learn what problems they have, to see if OpenTelemetry could be a solution, and maybe, just maybe, to explore this path together.
