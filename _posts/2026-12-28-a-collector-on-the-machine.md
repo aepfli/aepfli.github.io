@@ -12,29 +12,43 @@ date: 2026-12-28 08:00:00 +0100
 ---
 
 In [A Full Plate]({% post_url 2026-12-26-a-full-plate %}) I mentioned an idea around [OpenTelemetry](https://opentelemetry.io/) and the companies around Graz.
-I want to use this post to dig into it.
+It is still only an idea, and this post is me thinking it through in public.
 
 <!--more-->
 
-A lot of things are standardized in the industry already.
-We have [CAN](https://en.wikipedia.org/wiki/CAN_bus) and other standards to collect telemetry, but I am not sure if there is a standard for sending it over the air, for how to handle batching and sampling, and for what to do on the edge.
-OpenTelemetry has been working on this for ages already.
-It is hardened and production proven, just not in the IoT space, at least not that I am aware of.
+## What is already standardized
 
-And there are industries, with farming machines, logistics, and more, which rely heavily on telemetry data.
-As far as I know, a lot of them use their own software and their own tools, and implement all of it themselves.
+Machines have been producing telemetry for a long time, and a lot of it is standardized.
+[CAN](https://en.wikipedia.org/wiki/CAN_bus) moves the signals around inside the machine, farming equipment builds [ISOBUS](https://en.wikipedia.org/wiki/ISO_11783) on top of it, and construction fleets have ISO 15143-3 for getting telematics data out of a vendor's cloud.
 
-But what if we could simply run an [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) on the machine and load all this data into an observability tool?
+What I can't find is a shared answer for the part in between, the way from the machine to the backend.
+How to batch, how to sample, what to do on the edge when the connection is gone, and how to change any of that later.
+As far as I know, a lot of companies with farming machines, logistics fleets, and similar equipment write that software themselves, with their own tools and their own formats.
+
+OpenTelemetry has been working on exactly this part for years.
+It is hardened and production proven, and it [shows up on edge devices](https://developers.redhat.com/articles/2025/05/29/boost-red-hat-device-edge-observability-opentelemetry) already, but I have not seen it on the kind of machines I mean.
+
+## What if the machine ran a Collector
+
+What if we could simply run an [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) on the machine and load all this data into an observability tool?
+
 Integration suddenly gets easier.
-We only need to make a new sensor work with OpenTelemetry, standardize the data, label it correctly, and use OpenTelemetry from there onward.
+A new sensor only has to speak OpenTelemetry, with its data standardized and labeled correctly, and everything from there onward is OpenTelemetry.
 Integrating multiple different systems gets easier, and adding new functionality does too.
-As OpenTelemetry already handles the data and how to ingest it, there is only the machine part left to figure out, how to get local data into OpenTelemetry.
+OpenTelemetry already handles the data and how to ingest it, so the only part left to figure out is the machine side, how to get local data into the Collector.
 
-One module for over the air, maybe even air-gapped, and we already have such solutions.
-And a flexibility which might not have been there before.
-The Collector could be configured via [OpAMP](https://opentelemetry.io/docs/specs/opamp/), and there could be a flexibility gain, in theory.
+The rest is one module for the way over the air, maybe even for air-gapped setups, and solutions for that exist already.
+The Collector can be [built with only the parts a device needs](https://opentelemetry.io/docs/collector/extend/ocb/), and it could be configured remotely via [OpAMP](https://opentelemetry.io/docs/specs/opamp/).
+That would be a flexibility which might not have been there before, changing what a machine in the field reports without touching the machine.
+In theory.
 
-I am currently trying to find companies to just chitchat with, to find the problems they have, to see if OpenTelemetry could be a solution, and maybe, just maybe, to explore this path.
-I feel like this could also be some kind of research project, but this is way out of my domain.
+## Where I am with this
+
+All of this is theory, and it is way out of my domain.
+I know OpenTelemetry, I don't know tractors.
+There are probably good reasons why things are the way they are, bandwidth, hardware, certification, and I would like to hear them.
+
+So I am currently trying to find companies to just chitchat with, to learn what problems they have, to see if OpenTelemetry could be a solution, and maybe, just maybe, to explore this path together.
+I feel like this could also be some kind of research project.
 
 If you work with telemetry from machines and want to chat, [get in touch]({{ '/#contact' | relative_url }}).
