@@ -37,6 +37,10 @@ A new sensor only has to speak OpenTelemetry, with its data standardized and lab
 Integrating multiple different systems gets easier, and adding new functionality does too.
 OpenTelemetry already handles the data and how to ingest it, so the only part left to figure out is the machine side, how to get local data into the Collector.
 
+It could even take care of time synchronization.
+Instead of making every system on the machine agree on a clock, the Collector could stamp the data with the time it receives it, one clock for the whole machine.
+That is not exact, and for many signals it might be exact enough.
+
 The rest is one module for the way over the air, maybe even for air-gapped setups, and solutions for that exist already.
 The Collector can be [built with only the parts a device needs](https://opentelemetry.io/docs/collector/extend/ocb/), and it could be configured remotely via [OpAMP](https://opentelemetry.io/docs/specs/opamp/).
 That would be a flexibility which might not have been there before, changing what a machine in the field reports without touching the machine.
