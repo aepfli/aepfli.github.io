@@ -52,7 +52,7 @@ All of this is theory, and it is way out of my domain.
 The closest I have been was about 13 years ago, when I worked at Ecovas.
 CAMOS devices sat in the vehicles, waste disposal trucks, police cars, and others, and read from the CAN bus.
 [Sledenje](https://www.sledenje.com/en/), a fleet management and telematics platform, was the software on the other end that ingested the data.
-In projects with Saubermacher and Porr we used that data to analyze patterns and optimize routing.
+In projects with two waste collection companies, one in Styria and one in Serbia, we used that data to analyze patterns and optimize routing.
 That was long before OpenTelemetry existed, and I have not looked at how it is done since.
 There are probably good reasons why things are the way they are, bandwidth, hardware, certification, and I would like to hear them.
 
