@@ -7,6 +7,12 @@ tags:
 - Braindump
 author:
 - Simon Schrottner
+image:
+  path: /assets/posts/a-collector-on-the-machine.jpg
+  width: 1600
+  height: 900
+  credit: Simon Schrottner
+  alt: "Hundreds of blue and white lights strung overhead at night, receding into a single bright point."
 excerpt_separator: <!--more-->
 date: 2026-12-28 08:00:00 +0100
 ---
