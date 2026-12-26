@@ -45,6 +45,7 @@ Integration suddenly gets easier.
 A new sensor only has to speak OpenTelemetry, with its data standardized and labeled correctly, and everything from there onward is OpenTelemetry.
 Integrating multiple different systems gets easier, and adding new functionality does too.
 The same data can go to several destinations at once, the manufacturer's portal and the operator's own tooling, without a custom integration for each.
+
 Since September 2026 the [EU Data Act](https://www.matheson.com/insights/the-data-act-access-by-design-requirement-comes-into-force/) requires new connected products to give users access to their data by design, and it does not say how, so that question is on the table anyway.
 OpenTelemetry already handles the data and how to ingest it, so the only part left to figure out is the machine side, how to get local data into the Collector.
 
@@ -64,6 +65,7 @@ About 13 years ago I worked at Ecovas.
 CAMOS devices sat in the vehicles, waste disposal trucks, police cars, and others, and read from the CAN bus.
 [Sledenje](https://www.sledenje.com/en/), a fleet management and telematics platform, was the software on the other end that ingested the data.
 In projects with two waste collection companies, one in Styria and one in Serbia, we used that data to analyze patterns and optimize routing.
+
 That was long before OpenTelemetry existed, and I have not looked at how it is done since.
 There are probably good reasons why things are the way they are, bandwidth, hardware, certification, and I would like to hear them.
 Any serious attempt would have to be measured against what runs today, on data volume, on loss, on recovery after an outage, and on what the hardware can carry.
