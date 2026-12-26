@@ -1,0 +1,62 @@
+---
+layout: post
+title: "A Collector on the Machine"
+tags:
+- OpenTelemetry
+- Observability
+- Braindump
+author:
+- Simon Schrottner
+excerpt_separator: <!--more-->
+date: 2026-12-28 08:00:00 +0100
+---
+
+In [A Full Plate]({% post_url 2026-12-26-a-full-plate %}) I mentioned an idea around [OpenTelemetry](https://opentelemetry.io/) and the companies around Graz.
+It is still only an idea, and this post is me thinking it through in public.
+
+<!--more-->
+
+## What is already standardized
+
+Machines have been producing telemetry for a long time, and a lot of it is standardized.
+[CAN](https://en.wikipedia.org/wiki/CAN_bus) moves the signals around inside the machine, farming equipment builds [ISOBUS](https://en.wikipedia.org/wiki/ISO_11783) on top of it, and construction fleets have ISO 15143-3 for getting telematics data out of a vendor's cloud.
+
+What I can't find is a shared answer for the part in between, the way from the machine to the backend.
+How to batch, how to sample, what to do on the edge when the connection is gone, and how to change any of that later.
+As far as I know, a lot of companies with farming machines, logistics fleets, and similar equipment write that software themselves, with their own tools and their own formats.
+
+OpenTelemetry has been working on exactly this part for years.
+It is hardened and production proven, and it [shows up on edge devices](https://developers.redhat.com/articles/2025/05/29/boost-red-hat-device-edge-observability-opentelemetry) already, but I have not seen it on the kind of machines I mean.
+
+## What if the machine ran a Collector
+
+What if we could simply run an [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) on the machine and load all this data into an observability tool?
+
+Integration suddenly gets easier.
+A new sensor only has to speak OpenTelemetry, with its data standardized and labeled correctly, and everything from there onward is OpenTelemetry.
+Integrating multiple different systems gets easier, and adding new functionality does too.
+OpenTelemetry already handles the data and how to ingest it, so the only part left to figure out is the machine side, how to get local data into the Collector.
+
+It could even take care of time synchronization.
+Instead of making every system on the machine agree on a clock, the Collector could stamp the data with the time it receives it, one clock for the whole machine.
+That is not exact, and for many signals it might be exact enough.
+
+The rest is one module for the way over the air, maybe even for air-gapped setups, and solutions for that exist already.
+The Collector can be [built with only the parts a device needs](https://opentelemetry.io/docs/collector/extend/ocb/), and it could be configured remotely via [OpAMP](https://opentelemetry.io/docs/specs/opamp/).
+That would be a flexibility which might not have been there before, changing what a machine in the field reports without touching the machine.
+In theory.
+
+## Where I am with this
+
+All of this is theory, and it is way out of my domain.
+The closest I have been was about 13 years ago, when I worked at Ecovas.
+CAMOS devices sat in the vehicles, waste disposal trucks, police cars, and others, and read from the CAN bus.
+[Sledenje](https://www.sledenje.com/en/), a fleet management and telematics platform, was the software on the other end that ingested the data.
+In projects with two waste collection companies, one in Styria and one in Serbia, we used that data to analyze patterns and optimize routing.
+That was long before OpenTelemetry existed, and I have not looked at how it is done since.
+There are probably good reasons why things are the way they are, bandwidth, hardware, certification, and I would like to hear them.
+
+So I am currently trying to find companies to just chitchat with, to learn what problems they have, to see if OpenTelemetry could be a solution, and maybe, just maybe, to explore this path together.
+I feel like this could also be some kind of research project.
+
+If you work with telemetry from machines and want to chat, [get in touch]({{ '/#contact' | relative_url }}).
