@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Room Is Not a Place to Run the Agent"
+title: "A Shared Agent Is Not a Shared Picture"
 tags:
 - Agentic Systems
 - Left of the Loop
