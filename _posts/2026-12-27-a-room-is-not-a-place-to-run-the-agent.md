@@ -42,6 +42,11 @@ So the line is not prototype against product.
 A prototype that carries a decision you can't reverse fails the test, and a task deep inside a product can pass it.
 The trigger is the decision, not the stage.
 
+None of this keeps the agent out of the room.
+A team can use it together as a tool, to sketch three options, to draw the picture while people talk, or to show where two requests contradict each other.
+There the agent works for the conversation, and the people still have to say yes to each other.
+The trouble only starts when its output stands in for that yes.
+
 What I think these tools are good for:
 
 - Making the room cheaper to get into, for teams spread across time zones and offices.
