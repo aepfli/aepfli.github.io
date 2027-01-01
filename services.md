@@ -35,6 +35,8 @@ OpenFeature end to end, from a maintainer's perspective. Hands-on rollout work: 
   <dd>A defined project with a fixed price, a recurring day a week while the rollout lands, or embedded with the team as a senior engineer for a defined stretch.</dd>
 </dl>
 
+Both offers, and where the experience behind them comes from, are on [OpenFeature and feature flag consulting]({{ '/openfeature-consulting/' | relative_url }}).
+
 ### Scoping workshops
 
 Implementation is getting cheap, and the agreement about what to implement is what stays expensive. That agreement used to arrive free, as a byproduct of people grinding through the work together. It doesn't anymore.

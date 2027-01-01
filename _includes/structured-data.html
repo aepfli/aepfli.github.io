@@ -1,0 +1,102 @@
+{%- comment -%}
+schema.org data for search engines and assistants. Every page names the site and
+Simon; the front page and /about/ carry the full profile, the service pages the
+offers, the talks page the upcoming dates, and a post its article data.
+{%- endcomment -%}
+{%- assign person_id = '/#simon' | absolute_url -%}
+{%- assign site_id = '/#website' | absolute_url -%}
+{%- assign profile = site.data.profile -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }}
+      {%- if page.url == '/' or page.url == '/about/' or page.url == '/openfeature-consulting/' %},
+      "description": {{ profile.summary | jsonify }},
+      "jobTitle": {{ profile.job_title | jsonify }},
+      "image": {{ '/assets/portrait.jpg' | absolute_url | jsonify }},
+      "email": {{ site.author.email | jsonify }},
+      "address": { "@type": "PostalAddress", "addressLocality": "Pernegg an der Mur", "addressCountry": "AT" },
+      "knowsLanguage": ["en", "de"],
+      "knowsAbout": {{ profile.knows_about | jsonify }},
+      "memberOf": { "@type": "Organization", "name": "OpenFeature", "url": "https://openfeature.dev" }
+      {%- endif %},
+      "sameAs": {{ profile.same_as | jsonify }}
+    }
+    {%- if page.url == '/about/' %},
+    {
+      "@type": "ProfilePage",
+      "url": {{ page.url | absolute_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "mainEntity": { "@id": {{ person_id | jsonify }} }
+    }
+    {%- endif %}
+    {%- if page.url == '/' or page.url == '/services/' or page.url == '/openfeature-consulting/' %}
+    {%- for service in site.data.services %}
+    {%- if page.url != '/openfeature-consulting/' or service.url == page.url %},
+    {
+      "@type": "Service",
+      "name": {{ service.name | jsonify }},
+      "description": {{ service.description | jsonify }},
+      "url": {{ service.url | absolute_url | jsonify }},
+      "provider": { "@id": {{ person_id | jsonify }} }
+    }
+    {%- endif %}
+    {%- endfor %}
+    {%- endif %}
+    {%- if page.url == '/talks/' %}
+    {%- for talk in site.data.talks %}
+    {%- if talk.section == 'upcoming' and talk.start %},
+    {
+      "@type": "Event",
+      "name": {{ talk.event | jsonify }},
+      "description": {{ talk.title | prepend: 'Simon Schrottner speaks: ' | jsonify }},
+      "startDate": {{ talk.start | jsonify }},
+      "endDate": {{ talk.end | default: talk.start | jsonify }},
+      "location": { "@type": "Place", "name": {{ talk.where | jsonify }}, "address": {{ talk.where | jsonify }} },
+      "performer": { "@id": {{ person_id | jsonify }} },
+      "url": {{ talk.links.first.url | jsonify }}
+    }
+    {%- endif %}
+    {%- endfor %}
+    {%- endif %}
+    {%- if page.layout == 'post' %},
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page.url | absolute_url | append: '#post' | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      {%- if page.image.path %}
+      "image": {{ page.image.path | absolute_url | jsonify }},
+      {%- endif %}
+      {%- if page.tags.size > 0 %}
+      "keywords": {{ page.tags | jsonify }},
+      {%- endif %}
+      {%- if page.series %}
+      "isPartOf": { "@type": "CreativeWorkSeries", "name": {{ page.series | jsonify }} },
+      {%- endif %}
+      "inLanguage": "en",
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    }
+    {%- endif %}
+  ]
+}
+</script>

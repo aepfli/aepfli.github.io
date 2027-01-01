@@ -1,0 +1,10 @@
+{%- comment -%}
+jekyll-seo-tag without the two parts it gets wrong here. Its title is switched
+off because the layouts write their own, and its JSON-LD is cut off because it
+drops the author of a post when `author` is a list. structured-data.html writes
+that part instead.
+{%- endcomment -%}
+{%- capture seo_tag %}{% seo title=false %}{% endcapture -%}
+{{ seo_tag | split: '<script type="application/ld+json">' | first | strip }}
+<!-- End Jekyll SEO tag -->
+{% include structured-data.html %}

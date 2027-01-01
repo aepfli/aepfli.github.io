@@ -1,0 +1,20 @@
+# Who the site is about, for the structured data and llms.txt. Every entry is
+# also stated on a page: the roles and profiles on the front page, the rest on
+# the about and talks pages.
+
+job_title: "Independent software engineer and fractional CTO"
+summary: "Simon Schrottner is an independent software engineer from Austria. He is an OpenFeature maintainer and technical steering committee member, a CNCF Ambassador, and an AAIF Ambassador. He helps teams adopt OpenFeature and feature flags, works as a fractional CTO or Head of Engineering, and speaks at conferences."
+knows_about:
+  - "OpenFeature"
+  - "Feature flags"
+  - "OpenTelemetry"
+  - "Observability"
+  - "Developer experience"
+  - "Engineering leadership"
+same_as:
+  - "https://github.com/aepfli"
+  - "https://www.linkedin.com/in/aepfli/"
+  - "https://sessionize.com/simon-schrottner"
+  - "https://bsky.app/profile/aepfli.bsky.social"
+  - "https://stackoverflow.com/users/3708208"
+  - "https://www.credly.com/users/simon-schrottner"

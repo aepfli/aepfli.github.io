@@ -54,6 +54,9 @@ non-word token that appears in inline HTML need adding there.
   explicit `permalink`.
 - `assets/css/style.css` is the whole stylesheet, plain CSS with custom
   properties and a `prefers-color-scheme` dark theme. No build step.
+- `_data/profile.yml` and `_data/services.yml` say who Simon is and what he
+  offers, for the structured data in `_includes/structured-data.html` and for
+  `llms.txt`. A change to an offer in `services.md` belongs there too.
 - Fonts are self-hosted in `assets/fonts`, so a page load sends no request to a
   third party. The `@font-face` rules sit at the top of the stylesheet.
 - `_layouts/default.html` wraps a page in the reading column and is what every
