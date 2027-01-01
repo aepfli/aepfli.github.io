@@ -11,7 +11,7 @@ excerpt_separator: <!--more-->
 date: 2026-12-30 08:00:00 +0100
 ---
 
-We have started to discuss with an agent as a group.
+We have started to [discuss with an agent as a group]({% post_url 2026-12-27-a-shared-agent-is-not-a-shared-picture %}).
 A team sits in one shared space, prompts together, and implements together.
 At the same time every setup can be tuned to one person, with their own agents and their own style of working.
 
