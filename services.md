@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Services
+description: "Workshops and advisory on OpenFeature, feature flags, and AI adoption in engineering teams, plus fractional CTO and Head of Engineering work. Based in Austria, remote and on site."
 permalink: /services/
 eyebrow: Working together
 ---
@@ -41,7 +42,7 @@ Both offers, and where the experience behind them comes from, are on [OpenFeatur
 
 ### Working with AI as a team
 
-Everyone on the team already uses AI, each in their own way, and the bottleneck has moved to review, testing, and agreeing on what to build. We take one real piece of work from a shared spec, through an agent's implementation, to the team's review, and write down what has to change for that to become routine.
+Everyone on the team already uses AI, each in their own way, and the work now piles up in review and testing. We take one real piece of work from a shared spec, through an agent's implementation, to the team's review, and write down what has to change for that to become routine.
 
 The team decides how it wants to work and keeps the result, in plain documents that outlive whichever AI tool is in use this year.
 
@@ -49,7 +50,7 @@ The team decides how it wants to work and keeps the result, in plain documents t
   <dt>For</dt>
   <dd>CTOs and engineering leads whose developers got faster on their own, but whose releases didn't.</dd>
   <dt>Shape</dt>
-  <dd>A one-day workshop at a fixed price, or a pilot of about three months that starts with a baseline and ends with a written way of working.</dd>
+  <dd>A one-day workshop at a fixed price, or a pilot of about three months. The pilot starts by measuring how long work waits for review and how long it takes to reach production, and ends with the same numbers next to a written way of working.</dd>
 </dl>
 
 A [scoping workshop](#scoping-workshops) is the smallest way to try it.
@@ -67,7 +68,7 @@ A facilitated conversation with one output: a written record of what the system 
   <dd>A half-day or full-day session built around a real piece of upcoming work, with the spec as the deliverable. Usually the start of a longer engagement rather than a one-off.</dd>
 </dl>
 
-**Worth saying plainly:** this and the work on AI as a team come out of [Left of the Loop]({{ '/series/left-of-the-loop/' | relative_url }}), a working theory I'm building in public rather than a proven framework. The scoping session produces a real spec either way. The wider practice is something we would be testing together.
+**Worth saying plainly:** both this and working with AI as a team come out of [Left of the Loop]({{ '/series/left-of-the-loop/' | relative_url }}), a working theory I'm building in public rather than a proven framework. The scoping session produces a real spec either way. The wider practice is something we would be testing together.
 
 ### Developer experience advisory
 
