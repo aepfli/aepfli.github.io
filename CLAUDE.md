@@ -6,9 +6,10 @@ takes on.
 
 ## Writing
 
-**Read [VOICE.md](VOICE.md) before writing or editing any prose**, including site
-pages and marketing copy. The site and the *Left of the Loop* book share one
-voice, and the site pages are the ones most likely to drift out of it.
+**Read `../left-of-the-loop/voice-guide.md` before writing or editing any prose**,
+including site pages and marketing copy. If it isn't there, say so. The site and
+the *Left of the Loop* book share one voice, and the site pages are the ones most
+likely to drift out of it.
 
 The rule that gets broken most often: no em-dashes in prose.
 
