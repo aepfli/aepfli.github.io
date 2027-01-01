@@ -31,7 +31,6 @@ plugins:
 exclude:
   - README.md
   - CLAUDE.md
-  - VOICE.md
   - .markdownlint.yaml
   - .spelling
 
