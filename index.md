@@ -1,5 +1,6 @@
 ---
 layout: home
+title: "OpenFeature, AI adoption, and fractional CTO"
 ---
 
 <section class="home-hero">

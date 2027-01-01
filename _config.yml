@@ -1,5 +1,5 @@
 title: Simon Schrottner
-description: "Independent advisory on feature flagging and engineering practice. OpenFeature workshops and implementation, spec sessions, fractional Head of Engineering and CTO, and speaking. Based in Austria, working remotely and on site."
+description: "Simon Schrottner helps engineering teams adopt OpenFeature and feature flags, and agree on how they work with AI. OpenFeature maintainer, fractional CTO, and speaker, based in Austria, remote and on site."
 author:
   name: Simon Schrottner
   email: simon@schrottner.at
@@ -40,3 +40,13 @@ defaults:
       type: posts
     values:
       layout: post
+  # Preview image for shared links. A page with its own image overrides it.
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image:
+        path: /assets/social/simon-on-stage.jpg
+        width: 1200
+        height: 630
+        alt: "Simon Schrottner in a straw hat on stage at Devoxx Belgium"

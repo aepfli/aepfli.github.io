@@ -40,6 +40,9 @@ I take the stage as a CNCF Ambassador, an AAIF Ambassador, and an OpenFeature ma
   <dt>Open standards</dt>
   <dd>Vendor neutrality, and the governance that keeps them honest.</dd>
 
+  <dt>Agents at runtime</dt>
+  <dd>Which model answers, what an agent is allowed to do, and the switch that turns it off, with OpenTelemetry and OpenFeature.</dd>
+
   <dt>Engineering with agents</dt>
   <dd>Shifting engineering left, the <a href="{{ '/series/left-of-the-loop/' | relative_url }}">Left of the Loop</a> thesis.</dd>
 </dl>
