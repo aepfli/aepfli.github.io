@@ -3,7 +3,7 @@
 # the about and talks pages.
 
 job_title: "Independent software engineer and fractional CTO"
-summary: "Simon Schrottner is an independent software engineer from Austria. He is an OpenFeature maintainer and technical steering committee member, a CNCF Ambassador, and an AAIF Ambassador. He helps teams adopt OpenFeature and feature flags, works as a fractional CTO or Head of Engineering, and speaks at conferences."
+summary: "Simon Schrottner is an independent software engineer from Austria. He is an OpenFeature maintainer and technical steering committee member, a CNCF Ambassador, and an AAIF Ambassador. He helps teams adopt OpenFeature and feature flags and build a shared way of working with AI, works as a fractional CTO or Head of Engineering, and speaks at conferences."
 knows_about:
   - "OpenFeature"
   - "Feature flags"
@@ -11,6 +11,7 @@ knows_about:
   - "Observability"
   - "Developer experience"
   - "Engineering leadership"
+  - "AI in engineering teams"
 same_as:
   - "https://github.com/aepfli"
   - "https://www.linkedin.com/in/aepfli/"

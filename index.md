@@ -40,7 +40,7 @@ layout: home
       <div class="tracks">
         <article class="track">
           <h3>Advisory and workshops</h3>
-          <p>Time-boxed work where the value is the expertise rather than the hours. Feature flagging and OpenFeature from one of the standard's maintainers, and scoping workshops for teams working out how engineering holds together once agents write the code.</p>
+          <p>Time-boxed work where the value is the expertise rather than the hours. Feature flagging and OpenFeature from one of the standard's maintainers, and workshops and pilots for teams where everyone uses AI but there is no shared way of working with it yet.</p>
           <p class="track-note"><strong>For</strong>Teams who need a senior outside answer to a specific question, and platform or DevEx groups who want depth without another full-time hire.</p>
         </article>
         <article class="track">

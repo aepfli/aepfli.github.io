@@ -28,6 +28,8 @@ Hands-on sessions for engineering teams who are either starting with feature fla
 
 OpenFeature end to end, from a maintainer's perspective. Hands-on rollout work: integrating OpenFeature into your stack, wiring it into OpenTelemetry for SRE-grade observability, building the internal tooling around evaluation and audit, and unblocking edge cases by going to the source. As one of the project's maintainers I can shape the specification where it needs to bend, and help the in-house team carry the work forward after I'm gone.
 
+The same flags can hold the limits of an AI agent in production: which model answers, what the agent is allowed to do, and the switch that turns it off, all without a redeploy. I show that live in [Two Standards Walk Into an Agent](https://orange-case.github.io/slides/2026-11-20-cloud-native-denmark-presentation/).
+
 <dl class="offer-meta">
   <dt>For</dt>
   <dd>Teams adopting OpenFeature without in-house insider context, and anyone hitting the edges where the specification meets reality.</dd>
@@ -36,6 +38,21 @@ OpenFeature end to end, from a maintainer's perspective. Hands-on rollout work: 
 </dl>
 
 Both offers, and where the experience behind them comes from, are on [OpenFeature and feature flag consulting]({{ '/openfeature-consulting/' | relative_url }}).
+
+### Working with AI as a team
+
+Everyone on the team already uses AI, each in their own way, and the bottleneck has moved to review, testing, and agreeing on what to build. We take one real piece of work from a shared spec, through an agent's implementation, to the team's review, and write down what has to change for that to become routine.
+
+The team decides how it wants to work and keeps the result, in plain documents that outlive whichever AI tool is in use this year.
+
+<dl class="offer-meta">
+  <dt>For</dt>
+  <dd>CTOs and engineering leads whose developers got faster on their own, but whose releases didn't.</dd>
+  <dt>Shape</dt>
+  <dd>A one-day workshop at a fixed price, or a pilot of about three months that starts with a baseline and ends with a written way of working.</dd>
+</dl>
+
+A [scoping workshop](#scoping-workshops) is the smallest way to try it.
 
 ### Scoping workshops
 
@@ -50,7 +67,7 @@ A facilitated conversation with one output: a written record of what the system 
   <dd>A half-day or full-day session built around a real piece of upcoming work, with the spec as the deliverable. Usually the start of a longer engagement rather than a one-off.</dd>
 </dl>
 
-**Worth saying plainly:** this comes out of [Left of the Loop]({{ '/series/left-of-the-loop/' | relative_url }}), a working theory I'm building in public rather than a proven framework. The session produces a real spec either way. The wider practice is something we would be testing together.
+**Worth saying plainly:** this and the work on AI as a team come out of [Left of the Loop]({{ '/series/left-of-the-loop/' | relative_url }}), a working theory I'm building in public rather than a proven framework. The scoping session produces a real spec either way. The wider practice is something we would be testing together.
 
 ### Developer experience advisory
 

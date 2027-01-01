@@ -8,7 +8,11 @@
 
 - name: "OpenFeature implementation consulting"
   url: "/openfeature-consulting/"
-  description: "Integrating OpenFeature into an existing stack and wiring it into OpenTelemetry, from a maintainer of the project. A defined project, a recurring day a week, or embedded with the team."
+  description: "Integrating OpenFeature into an existing stack and wiring it into OpenTelemetry, from a maintainer of the project, including flags that limit AI agents at runtime. A defined project, a recurring day a week, or embedded with the team."
+
+- name: "Working with AI as a team"
+  url: "/services/#working-with-ai-as-a-team"
+  description: "Helping engineering teams turn individual AI use into a shared way of working, from a shared spec through an agent's implementation to the team's review. A one-day workshop, or a pilot of about three months."
 
 - name: "Scoping workshops"
   url: "/services/#scoping-workshops"
