@@ -78,5 +78,3 @@ It gives people the safety and the freedom to move forward, individually, as a t
 
 The best units I worked in knew their goal, knew their boundaries, and knew what was mission critical to their success.
 An agent working in such a unit needs the same three things, written down.
-
-If you want someone to sit down with your teams and write down what they owe each other before the agents arrive, [get in touch]({{ '/#contact' | relative_url }}).

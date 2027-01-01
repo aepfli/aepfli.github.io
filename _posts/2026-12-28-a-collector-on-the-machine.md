@@ -72,5 +72,3 @@ Any serious attempt would have to be measured against what runs today, on data v
 
 So I am currently trying to find companies to just chitchat with, to learn what problems they have, to see if OpenTelemetry could be a solution, and maybe, just maybe, to explore this path together.
 I feel like this could also be a research project, with a university as a partner and research funding behind it, which would make it a smaller bet for a company to say yes to.
-
-If you work with telemetry from machines and want to chat, [get in touch]({{ '/#contact' | relative_url }}).

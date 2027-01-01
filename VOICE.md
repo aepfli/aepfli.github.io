@@ -66,6 +66,8 @@ Quoted or reported speech keeps whatever pronoun was actually said.
 - Framework language: "In this section I will argue..."
 - Em-dashes in prose, anywhere. They survive only in epigraph attribution lines
   and in footnotes
+- A pitch at the end of a post. Posts end on the thought, and an honest question
+  to the reader is fine, an offer of the services isn't
 
 ## Patterns to collapse
 
