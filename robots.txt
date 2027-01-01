@@ -1,0 +1,10 @@
+---
+layout: null
+permalink: /robots.txt
+---
+# Everyone is welcome to read this site. That includes AI assistants and their
+# search, and the crawlers that collect text for training.
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

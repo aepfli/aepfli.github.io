@@ -1,0 +1,43 @@
+---
+layout: null
+permalink: /llms.txt
+---
+{%- assign series_pages = site.pages | where_exp: "p", "p.url contains '/series/'" | sort: "title" -%}
+# {{ site.title }}
+
+> {{ site.data.profile.summary }}
+
+Contact: {{ site.author.email }}. A first call of half an hour is free, booked at https://calendar.app.google/XiivjTTvJAGM9mkE8.
+
+## About
+
+- [About Simon]({{ '/about/' | absolute_url }}): how he works and how he got here
+- [Projects]({{ '/projects/' | absolute_url }}): open source work on OpenFeature, flagd, JUnit Pioneer, Keptn, and The Orange Case
+- [OpenFeature and feature flag consulting]({{ '/openfeature-consulting/' | absolute_url }}): who can help with OpenFeature or feature flags, and how
+
+## Services
+{% for service in site.data.services %}
+- [{{ service.name }}]({{ service.url | absolute_url }}): {{ service.description }}
+{%- endfor %}
+
+## Upcoming talks
+{% for talk in site.data.talks %}{% if talk.section == 'upcoming' %}
+- [{{ talk.event }}, {{ talk.where }}]({{ talk.links.first.url }}): {{ talk.when }}, {{ talk.title }}
+{%- endif %}{% endfor %}
+- [All talks]({{ '/talks/' | absolute_url }}): topics, formats, recordings, and slides
+
+## Series
+{% for p in series_pages %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {% assign parts = site.posts | where: "series", p.title %}{{ parts.size }} posts
+{%- endfor %}
+- [Left of the Loop, the book](https://leftoftheloop.dev): a working draft
+
+## Posts on OpenFeature and feature flags
+{% assign flag_posts = site.posts | where_exp: "p", "p.tags contains 'OpenFeature'" %}{% for post in flag_posts %}{% unless post.series == "Dancing the Limbo" %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.date | date: "%Y-%m-%d" }}
+{%- endunless %}{% endfor %}
+
+## Optional
+
+- [All posts]({{ '/blog/' | absolute_url }}): everything on the blog, newest first
+- [Feed]({{ '/feed.xml' | absolute_url }}): the latest posts in full, as Atom

@@ -1,0 +1,27 @@
+# The offers, in short, for the machine-readable side of the site: the
+# structured data in _includes/structured-data.html and llms.txt. The prose
+# lives in services.md, so a change to an offer there belongs here too.
+
+- name: "Feature flagging workshops"
+  url: "/openfeature-consulting/"
+  description: "Hands-on sessions for engineering teams on feature flag patterns, failure modes, observability for flag evaluation, and rolling out OpenFeature. One or two days, on site or remote, fixed price."
+
+- name: "OpenFeature implementation consulting"
+  url: "/openfeature-consulting/"
+  description: "Integrating OpenFeature into an existing stack and wiring it into OpenTelemetry, from a maintainer of the project. A defined project, a recurring day a week, or embedded with the team."
+
+- name: "Scoping workshops"
+  url: "/services/#scoping-workshops"
+  description: "A facilitated half-day or full-day session that ends in a written spec everyone in the room has agreed to."
+
+- name: "Developer experience advisory"
+  url: "/services/#developer-experience-advisory"
+  description: "Ongoing input on tooling, testing, CI/CD, build systems, code quality, and internal platforms. A recurring half-day or day a month, or a fixed-scope review."
+
+- name: "Fractional engineering leadership"
+  url: "/services/#fractional-engineering-leadership"
+  description: "Head of Engineering or CTO part-time, for companies with their first one or two engineering teams. One to two days a week, three to six months, fixed monthly fee."
+
+- name: "Speaking"
+  url: "/talks/"
+  description: "Conference sessions, keynotes, workshops, and in-house talks on feature flagging, observability, developer experience, open standards, and engineering with agents, in English or German."
