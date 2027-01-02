@@ -28,4 +28,4 @@
 
 - name: "Speaking"
   url: "/talks/"
-  description: "Conference sessions, keynotes, workshops, and in-house talks on feature flagging, observability, developer experience, open standards, and engineering with agents, in English or German."
+  description: "Conference sessions, keynotes, workshops, and in-house talks on feature flagging, observability, developer experience, open standards, agents at runtime, and engineering with agents, in English or German."
